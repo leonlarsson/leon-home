@@ -64,12 +64,12 @@ function RouteComponent() {
             Embark Studios
           </a>{" "}
           where I work on{" "}
-          <a href="https://reachthefinals.com" target="_blank" rel="noreferrer" className="link" draggable={false}>
-            THE FINALS
-          </a>{" "}
-          and{" "}
           <a href="https://arcraiders.com" target="_blank" rel="noreferrer" className="link" draggable={false}>
             ARC Raiders
+          </a>{" "}
+          and{" "}
+          <a href="https://reachthefinals.com" target="_blank" rel="noreferrer" className="link" draggable={false}>
+            THE FINALS
           </a>
           . My{" "}
           <Link to="/cv" target="_blank" className="link whitespace-nowrap">
