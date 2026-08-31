@@ -17,6 +17,7 @@ const raccoonHttpImage2 = "/images/projects/raccoonhttp2.png";
 const timestamperImage1 = "/images/projects/timestamper1.png";
 const timestamperImage2 = "/images/projects/timestamper2.png";
 const timezoneRacerImage1 = "/images/projects/timezoneracer1.png";
+const kajImage1 = "/images/projects/kaj1.png";
 
 const tags = {
   GO: { name: "Go", color: "#00add8" },
@@ -480,5 +481,23 @@ export default [
     tags: [tags.GO, tags.API, tags.DISGO],
     githubLink: "https://github.com/leonlarsson/bfstats-go",
     displayInCv: true,
+  },
+  {
+    slug: "omarchy-kaj",
+    slugAliases: ["kaj"],
+    name: "Kaj",
+    description: ["An Omarchy plugin to display and work with Docker."],
+    shortDescription: "An Omarchy plugin to display and work with Docker.",
+    year: "2026",
+    tags: [tags.JS],
+    images: [kajImage1],
+    githubLink: "https://github.com/leonlarsson/omarchy-kaj",
+    extraLinks: [
+      {
+        name: "Omarchy Plugins",
+        link: "https://plugins.omarchy.org/plugin.html?id=mozzy.kaj",
+        type: "link",
+      },
+    ],
   },
 ] satisfies Project[] as Project[];
