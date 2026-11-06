@@ -18,6 +18,11 @@ const timestamperImage1 = "/images/projects/timestamper1.png";
 const timestamperImage2 = "/images/projects/timestamper2.png";
 const timezoneRacerImage1 = "/images/projects/timezoneracer1.png";
 const kajImage1 = "/images/projects/kaj1.png";
+const isometricsImage1 = "/images/projects/isometrics1.jpg";
+const isometricsImage2 = "/images/projects/isometrics2.jpg";
+const isometricsImage3 = "/images/projects/isometrics3.jpg";
+const isometricsImage4 = "/images/projects/isometrics4.jpg";
+const isometricsImage5 = "/images/projects/isometrics5.jpg";
 
 const tags = {
   GO: { name: "Go", color: "#00add8" },
@@ -32,6 +37,7 @@ const tags = {
   TANSTACK_ROUTER: { name: "TanStack Router" },
   TANSTACK_QUERY: { name: "TanStack Query" },
   TAILWIND: { name: "Tailwind" },
+  THREEJS: { name: "three.js" },
   NODE: { name: "Node.js" },
   BUN: { name: "Bun" },
   DISCORDJS: { name: "discord.js" },
@@ -499,5 +505,30 @@ export default [
         type: "link",
       },
     ],
+  },
+  {
+    slug: "isometrics",
+    slugAliases: ["iso"], 
+    name: "Isometrics",
+    description: [
+      "A browser app for building animated 3D miniature worlds that show your data. Place buildings and vehicles, draw roads and water, and label it all with your numbers.",
+      "It is built with TanStack Start and React Three Fiber, and runs on Cloudflare Workers.",
+    ],
+    shortDescription: "Build animated 3D miniature worlds that show your data, in the browser.",
+    year: "2026",
+    tags: [tags.TANSTACK_START, tags.REACT, tags.THREEJS, tags.CLOUDFLARE_WORKERS, tags.TS],
+    images: [isometricsImage1, isometricsImage2, isometricsImage3, isometricsImage4, isometricsImage5],
+    link: "https://isometrics.leonlarsson.com",
+    hidePreview: true,
+    githubLink: "https://github.com/leonlarsson/isometrics",
+    extraLinks: [
+      {
+        name: "Stockholm template",
+        link: "https://isometrics.leonlarsson.com/templates/stockholm",
+        type: "link",
+      },
+    ],
+    featureInHome: true,
+    displayInCv: true,
   },
 ] satisfies Project[] as Project[];

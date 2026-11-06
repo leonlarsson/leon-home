@@ -243,6 +243,7 @@ function RouteComponent() {
                     project.images.length === 1 && "grid-cols-1",
                     project.images.length === 2 && "grid-cols-2",
                     project.images.length === 3 && "grid-cols-3",
+                    project.images.length > 3 && "grid-cols-2",
                   )}
                 >
                   {project.images.map((image) => (
@@ -251,6 +252,7 @@ function RouteComponent() {
                       <img
                         src={image}
                         alt={`Project ${project.name}.`}
+                        loading="lazy"
                         className={cn("mx-auto select-none rounded", project.images!.length > 1 && "lg:w-full")}
                       />
                     </div>
