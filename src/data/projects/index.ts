@@ -508,7 +508,7 @@ export default [
   },
   {
     slug: "isometrics",
-    slugAliases: ["iso"], 
+    slugAliases: ["iso"],
     name: "Isometrics",
     description: [
       "A browser app for building animated 3D miniature worlds that show your data. Place buildings and vehicles, draw roads and water, and label it all with your numbers.",
