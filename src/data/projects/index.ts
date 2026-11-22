@@ -23,9 +23,15 @@ const isometricsImage2 = "/images/projects/isometrics2.jpg";
 const isometricsImage3 = "/images/projects/isometrics3.jpg";
 const isometricsImage4 = "/images/projects/isometrics4.jpg";
 const isometricsImage5 = "/images/projects/isometrics5.jpg";
+const truckSaveEditorImage1 = "/images/projects/trucksaveeditor-overview.png";
+const truckSaveEditorImage2 = "/images/projects/trucksaveeditor-road-map.png";
+const truckSaveEditorImage3 = "/images/projects/trucksaveeditor-fleet.png";
+const truckSaveEditorImage4 = "/images/projects/trucksaveeditor-statistics.png";
+const truckSaveEditorImage5 = "/images/projects/trucksaveeditor-save.png";
 
 const tags = {
   GO: { name: "Go", color: "#00add8" },
+  RUST: { name: "Rust", color: "#dea584" },
   JS: { name: "JavaScript", color: "#f1e05a" },
   TS: { name: "TypeScript", color: "#3178c6" },
   HTML: { name: "HTML", color: "#e34c26" },
@@ -38,6 +44,7 @@ const tags = {
   TANSTACK_QUERY: { name: "TanStack Query" },
   TAILWIND: { name: "Tailwind" },
   THREEJS: { name: "three.js" },
+  GPUI: { name: "GPUI" },
   NODE: { name: "Node.js" },
   BUN: { name: "Bun" },
   DISCORDJS: { name: "discord.js" },
@@ -528,6 +535,28 @@ export default [
         type: "link",
       },
     ],
+    featureInHome: true,
+    displayInCv: true,
+  },
+  {
+    slug: "truck-save-editor",
+    slugAliases: ["tse", "save-editor", "ets2-save-editor"],
+    name: "Truck Save Editor",
+    description: [
+      "A desktop app for editing Euro Truck Simulator 2 save files: money, levels, trucks, drivers, garages and more. It is written in Rust with GPUI and runs natively on Windows.",
+      "It reads the game's encrypted and binary save formats and its own data files, keeps a list of every change with undo and redo, and backs up each save before writing it. It also draws a zoomable map of every road in the game, read from the game's map files.",
+    ],
+    shortDescription: "A Rust desktop app for editing Euro Truck Simulator 2 save files.",
+    year: "2026",
+    tags: [tags.RUST, tags.GPUI],
+    images: [
+      truckSaveEditorImage1,
+      truckSaveEditorImage2,
+      truckSaveEditorImage3,
+      truckSaveEditorImage4,
+      truckSaveEditorImage5,
+    ],
+    githubLink: "https://github.com/leonlarsson/truck-save-editor",
     featureInHome: true,
     displayInCv: true,
   },
