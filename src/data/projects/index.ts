@@ -26,8 +26,9 @@ const isometricsImage5 = "/images/projects/isometrics5.jpg";
 const truckSaveEditorImage1 = "/images/projects/trucksaveeditor-overview.png";
 const truckSaveEditorImage2 = "/images/projects/trucksaveeditor-road-map.png";
 const truckSaveEditorImage3 = "/images/projects/trucksaveeditor-fleet.png";
-const truckSaveEditorImage4 = "/images/projects/trucksaveeditor-statistics.png";
-const truckSaveEditorImage5 = "/images/projects/trucksaveeditor-save.png";
+const truckSaveEditorImage4 = "/images/projects/trucksaveeditor-live.png";
+const truckSaveEditorImage6 = "/images/projects/trucksaveeditor-wrapped-slides.png";
+const truckSaveEditorImage7 = "/images/projects/trucksaveeditor-wrapped.png";
 
 const tags = {
   GO: { name: "Go", color: "#00add8" },
@@ -543,18 +544,20 @@ export default [
     slugAliases: ["tse", "save-editor", "ets2-save-editor"],
     name: "Truck Save Editor",
     description: [
-      "A desktop app for editing Euro Truck Simulator 2 save files: money, levels, trucks, drivers, garages and more. It is written in Rust with GPUI and runs natively on Windows.",
+      "A desktop app for editing Euro Truck Simulator 2 and American Truck Simulator save files: money, levels, trucks, drivers, garages and more. It is written in Rust with GPUI and runs natively on Windows.",
       "It reads the game's encrypted and binary save formats and its own data files, keeps a list of every change with undo and redo, and backs up each save before writing it. It also draws a zoomable map of every road in the game, read from the game's map files.",
+      "Wrapped plays your career as a story of slides, like Spotify Wrapped, which you can export as pictures or a video. Live shows the running game on the map while you drive.",
     ],
-    shortDescription: "A Rust desktop app for editing Euro Truck Simulator 2 save files.",
+    shortDescription: "A Rust desktop app for editing Euro Truck Simulator 2 and American Truck Simulator save files.",
     year: "2026",
     tags: [tags.RUST, tags.GPUI],
     images: [
+      truckSaveEditorImage6,
+      truckSaveEditorImage7,
       truckSaveEditorImage1,
       truckSaveEditorImage2,
       truckSaveEditorImage3,
       truckSaveEditorImage4,
-      truckSaveEditorImage5,
     ],
     githubLink: "https://github.com/leonlarsson/truck-save-editor",
     featureInHome: true,
