@@ -90,7 +90,6 @@ export const employmentSection: CVEmploymentSection = {
   },
   history: [
     {
-      title: "Fullstack Engineer",
       company: "Embark Studios",
       companyUrl: "https://www.embark-studios.com/",
       logo: "/images/embarklogo.png",
@@ -102,10 +101,9 @@ export const employmentSection: CVEmploymentSection = {
           "Jag arbetar som Fullstack Engineer på Embark Studios, där jag bygger interna live service-plattformar och utåtriktade hemsidor för [ARC Raiders](https://arcraiders.com/) och [THE FINALS](https://reachthefinals.com/), med TypeScript, React, Next.js, Python, Golang, och Postgres.",
         ],
       },
-      start: "2025-04-14",
+      roles: [{ title: "Fullstack Engineer", start: "2025-04-14" }],
     },
     {
-      title: "Software Developer",
       company: "Oksidia",
       companyUrl: "https://www.eepos.fi/en/",
       logo: "/images/oksidialogo_notext.png",
@@ -117,11 +115,9 @@ export const employmentSection: CVEmploymentSection = {
           "Jag arbetade som mjukvaruutvecklare på Oksidia, där jag utvecklade och underhöll [Eepos](https://www.eepos.fi/en/), en plattform för skolor. De språk och tekniker jag använde inkluderar JavaScript, TypeScript, PHP, Angular, Laravel och SQL.",
         ],
       },
-      start: "2024-05-27",
-      end: "2025-04-03",
+      roles: [{ title: "Software Developer", start: "2024-05-27", end: "2025-04-03" }],
     },
     {
-      title: "Community & Support Specialist",
       company: "Sharkmob",
       companyUrl: "https://sharkmob.com",
       logo: "/images/smlogo_notext.png",
@@ -135,11 +131,9 @@ export const employmentSection: CVEmploymentSection = {
           "Bidrog även till webbutveckling och gav tekniska specifikationer för [RE_HACK ARG-hemsidan](https://exoborne.com/rehack).",
         ],
       },
-      start: "2022-08-10",
-      end: "2024-05-26",
+      roles: [{ title: "Community & Support Specialist", start: "2022-08-10", end: "2024-05-26" }],
     },
     {
-      title: "Localization/QA Tester - Swedish",
       company: "Electronic Arts",
       companyUrl: "https://ea.com",
       logo: "/images/ealogo.png",
@@ -153,8 +147,7 @@ export const employmentSection: CVEmploymentSection = {
           "Arbetade med 27 DLC:er för The Sims 4, samt FIFA 21, LOTR: Heroes of Middle-earth och PvZ 3.",
         ],
       },
-      start: "2019-11-11",
-      end: "2022-07-29",
+      roles: [{ title: "Localization/QA Tester - Swedish", start: "2019-11-11", end: "2022-07-29" }],
     },
   ],
 } satisfies CVEmploymentSection;

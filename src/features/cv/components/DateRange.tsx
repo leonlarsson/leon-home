@@ -2,9 +2,20 @@ type Props = {
   locale: string;
   start: string;
   end?: string;
+  /** "year" shows e.g. 2025 - Present, "month" shows e.g. Apr 2025 - Present */
+  precision?: "year" | "month";
 };
 
-export const CVDateRange = ({ locale, start, end }: Props) => {
+const formatDate = (date: string, locale: string, precision: "year" | "month") => {
+  if (precision === "year") return date.slice(0, 4);
+  return new Date(date).toLocaleDateString(locale === "en" ? "en-GB" : "sv-SE", {
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+};
+
+export const CVDateRange = ({ locale, start, end, precision = "year" }: Props) => {
   const startDate = new Date(start);
   const endDate = end ? new Date(end) : new Date();
   const durationInDays = Math.floor((endDate.getTime() - startDate.getTime()) / (1000 * 60 * 60 * 24));
@@ -16,8 +27,8 @@ export const CVDateRange = ({ locale, start, end }: Props) => {
         locale === "en" ? "days" : "dagar"
       } ${!end ? (locale === "en" ? "and counting" : "och pågår") : ""}`}
     >
-      {start.slice(0, 4)} {locale === "en" ? "-" : "–"}{" "}
-      {end?.slice(0, 4) ?? (locale === "en" ? "Present" : "Nuvarande")}
+      {formatDate(start, locale, precision)} {locale === "en" ? "-" : "–"}{" "}
+      {end ? formatDate(end, locale, precision) : locale === "en" ? "Present" : "Nuvarande"}
     </span>
   );
 };

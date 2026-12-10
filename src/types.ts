@@ -103,17 +103,28 @@ export type CVEmploymentSection = {
     sv: string[];
   };
   history: {
-    title: string;
     company: string;
     companyUrl: string;
     logo?: string;
+    /** Description of the whole stint at the company, shown below the role(s) */
     description: {
       en: string[];
       sv: string[];
     };
-    start: DateString;
-    end?: DateString;
+    /** Roles held at the company, newest first. The company's date range is derived from these. */
+    roles: CVEmploymentRole[];
   }[];
+};
+
+export type CVEmploymentRole = {
+  title: string;
+  start: DateString;
+  end?: DateString;
+  /** Optional role-specific description, shown under the role in the timeline */
+  description?: {
+    en: string[];
+    sv: string[];
+  };
 };
 
 export type CVEducationSection = {
