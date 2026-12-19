@@ -23,6 +23,13 @@ const isometricsImage2 = "/images/projects/isometrics2.jpg";
 const isometricsImage3 = "/images/projects/isometrics3.jpg";
 const isometricsImage4 = "/images/projects/isometrics4.jpg";
 const isometricsImage5 = "/images/projects/isometrics5.jpg";
+const linjalImage1 = "/images/projects/linjal1.jpg";
+const linjalImage2 = "/images/projects/linjal2.jpg";
+const linjalImage3 = "/images/projects/linjal3.jpg";
+const linjalImage4 = "/images/projects/linjal4.jpg";
+const linjalImage5 = "/images/projects/linjal5.jpg";
+const linjalImage6 = "/images/projects/linjal6.jpg";
+const linjalImage7 = "/images/projects/linjal7.jpg";
 const truckSaveEditorImage1 = "/images/projects/trucksaveeditor-overview.png";
 const truckSaveEditorImage2 = "/images/projects/trucksaveeditor-road-map.png";
 const truckSaveEditorImage3 = "/images/projects/trucksaveeditor-fleet.png";
@@ -560,6 +567,45 @@ export default [
       truckSaveEditorImage4,
     ],
     githubLink: "https://github.com/leonlarsson/truck-save-editor",
+    featureInHome: true,
+    displayInCv: true,
+  },
+  {
+    slug: "linjal",
+    slugAliases: ["linework"],
+    name: "Linjal",
+    description: [
+      "A browser editor for drawing and animating SVG and vector art. Open an SVG or draw from scratch, fill the surfaces between lines, animate with keyframes, and export SVG, animated SVG, PNG, GIF or video.",
+      "It also has a pattern generator on a page of its own, for making backgrounds and wallpapers in fifteen kinds of pattern, saved as PNG or SVG or shared as a link.",
+      "It is built with TanStack Start and React, draws on a canvas, and runs on Cloudflare Workers.",
+    ],
+    shortDescription: "Draw and animate SVG and vector art, in the browser.",
+    year: "2026",
+    tags: [tags.TANSTACK_START, tags.REACT, tags.CLOUDFLARE_WORKERS, tags.TS],
+    images: [
+      linjalImage1,
+      linjalImage6,
+      linjalImage2,
+      linjalImage4,
+      linjalImage3,
+      linjalImage7,
+      linjalImage5,
+    ],
+    link: "https://linjal.app",
+    hidePreview: true,
+    githubLink: "https://github.com/leonlarsson/linjal",
+    extraLinks: [
+      {
+        name: "Pattern generator",
+        link: "https://linjal.app/patterns",
+        type: "link",
+      },
+      {
+        name: "Neon Street template",
+        link: "https://linjal.app/template/neon-street",
+        type: "link",
+      },
+    ],
     featureInHome: true,
     displayInCv: true,
   },
