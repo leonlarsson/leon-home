@@ -205,7 +205,7 @@ function RouteComponent() {
           <div className="flex flex-col gap-2">
             {projects
               .filter((x) => x.featureInHome)
-              .toSorted((a, b) => Number.parseInt(b.year) - Number.parseInt(a.year))
+              .toReversed()
               .map((project) => (
                 <ProjectCard key={project.slug} project={project} />
               ))}
